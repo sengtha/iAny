@@ -114,8 +114,10 @@ valuable contribution:
    (`ឥ ឦ ឧ …`), **composite vowels**, and **punctuation**.
 4. Ideally, get sign-off from a Khmer Braille teacher or a blind Khmer reader.
 
-There is an open issue to add unit tests for the converter — a great place to
-lock in verified mappings.
+Run `npm run test:braille` from the repository root to check the examples in
+`packages/core/src/khmerbraille.test.ts`. They cover both BRF and Unicode
+dots. The examples record current behavior and still need the human review
+described above.
 
 ---
 
